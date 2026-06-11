@@ -1,31 +1,44 @@
-# 🚀 Son Viraj: Yerçekimini Unut, Uçuşa Geç! 🌌
+# Son Viraj
 
-*(Bu projede `import antigravity` yazarak göklere çıkmanın sırrını bulduk. Şaka bir yana, sadece Python ve biraz hayal gücüyle yerçekimine ve fizike meydan okuyoruz!)*
+**Yönetim Bilişim Sistemleri (YBS) Dönem Sonu Projesi**
 
-Klasik yarışları, sıkıcı asfaltları ve o ağırlık yapan fizik kurallarını bir kenara bırakın. **Son Viraj**, sıfır eforla maksimum heyecan yaşamanız için tasarlandı. Tıpkı o meşhur xkcd karikatüründe olduğu gibi: Kod yazmayı bıraktık, artık uçuyoruz! Python'un o efsanevi özgürleştirici hissi, artık tamamen oynanabilir bir yarış ve macera deneyimi olarak karşınızda.
+"Son Viraj", Python programlama dili ve Pygame kütüphanesi kullanılarak geliştirilmiş 2D tabanlı bir yarış/macera oyunudur. Bu proje, üniversite dönem sonu ödevi kapsamında, programlama temellerinin ve yazılım mimarisi konseptlerinin pratik bir uygulaması olarak tasarlanmıştır.
 
-## 🛸 Bu Oyunda Sizi Neler Bekliyor?
+## Projenin Amacı
 
-*   **Yerçekimine Meydan Okuyan Engeller:** Karşınıza çıkan engelleri aşmak için kurallara değil, reflekslerinize güvenin. Zaten yerçekimi yok, engelleri aşmak hiç bu kadar akıcı olmamıştı!
-*   **Ruh Halinize Göre Ses Dalgaları:** Müziksiz bir uçuş düşünülemez. Menüde sizi havaya sokacak, kazanmanın zaferini uzay boşluğunda yankılandıracak (`win`) ve yere çakılmanın (ama anında tekrar havalanmanın) hüznünü yaşatacak (`lose`) epik müzikler eklendi.
-*   **Kurulum Derdi Yok (Sıfır Efor!):** Kütüphanelerle, ortam değişkenleriyle, bağımlılıklarla boğuşmak kimin umrunda? Hazır derlenmiş efsanevi `.exe` dosyamıza tıklayın ve saniyeler içinde uçuşa geçin.
+Bu projenin temel geliştirilme amacı aşağıdaki yazılım ve algoritma konseptlerini pratiğe dökmektir:
 
-## 🕹️ Nasıl Oynanır?
+*   **Oyun Döngüsü (Game Loop):** Sürekli güncellenen ekran işleme (rendering), kullanıcı olaylarını (event) yakalama ve kare hızı (FPS) optimizasyonu.
+*   **Algoritma Mantığı:** Çarpışma tespiti (collision detection), rastgele engel üretimi ve dinamik zorluk artışı algoritmalarının entegrasyonu.
 
-Çok basit! Çünkü en iyi uçuşlar karmaşık tuş kombinasyonlarıyla değil, saf hislerle yapılır. Reflekslerini kullan, engellere çarpma ve o son virajı uçarak dön!
+## Oyunun Özellikleri
 
-## 🛠️ Kamera Arkası (Hafif ve Uçuran Teknolojiler)
+*   **Dinamik Engeller:** Oyun süresi boyunca rastgele konumlarda ve hızlarda üretilen, oyuncunun reflekslerini ve algoritmanın hata toleransını test eden engel mekaniği.
+*   **Durum Yönetimi (State Management):** Ana menü, aktif oyun süreci, başarı (win) ve başarısızlık (lose) ekranları arasında izole bir geçiş sağlayan durum makinesi mantığı.
+*   **Ses ve Müzik Entegrasyonu:** `pygame.mixer` modülü kullanılarak oyuna entegre edilmiş, mevcut duruma (menü, arka plan, kazanma ve kaybetme durumları) göre tetiklenen dinamik ses sistemi.
 
-*   **Oyun Motoru:** Pygame (Yerçekimi kapatma yaması uygulanmış halde!)
-*   **Dil:** Python (Başka ne olabilirdi ki? Havadayken ağırlık yapmayan tek dil.)
-*   **Çalıştırılabilir:** Klasördeki `.exe` dosyasını bulun, çift tıklayın ve kemerlerinizi bağlamayın (çünkü onlara ihtiyacınız yok).
+## Kullanılan Teknolojiler
 
-## 🌌 Uçuşa Katılmak İstersen...
+*   **Programlama Dili:** Python 3
+*   **Kütüphane / Oyun Motoru:** Pygame
+*   **Derleyici:** PyInstaller (Projenin herhangi bir Python ortamına ihtiyaç duymadan çalışabilen bağımsız bir `.exe` dosyasına dönüştürülmesi için kullanılmıştır.)
 
-Eğer sen de kodlara kendi anti-yerçekimi modülünü eklemek, yeni engeller veya galaksiler arası müzikler koymak istersen, repo senin! Kodu klonla, içine biraz büyü kat ve bize uçarak bir Pull Request yolla.
+## Kurulum ve Çalıştırma Talimatları
+
+Projeyi iki farklı yöntemle çalıştırabilirsiniz:
+
+### 1. Kaynak Kod Üzerinden Çalıştırma
+Sisteminizde Python 3 yüklüyse, aşağıdaki adımları izleyerek oyunu başlatabilirsiniz:
+1. Terminal veya komut satırını açın.
+2. Proje dizinine gidin.
+3. Gerekli bağımlılığı kurmak için şu komutu çalıştırın: `pip install pygame`
+4. Oyunu başlatmak için ana betiği çalıştırın: `python main.py`
+
+### 2. Yürütülebilir Dosya (.exe) Üzerinden Çalıştırma
+Bilgisayarınızda Python veya herhangi bir ek kütüphane kurulu olmasına gerek yoktur:
+1. Proje dizininde (veya `dist/` klasörü içerisinde) yer alan `.exe` uzantılı derlenmiş oyun dosyasına çift tıklayarak oyunu doğrudan başlatabilirsiniz.
 
 ---
 
-*"Her şey ne kadar kolay değil mi? Sadece birkaç satır kod yazdık ve şimdi uçuyoruz..."*
-
-**Uçuşa geçiliyor... 3... 2... 1... 🚀✨**
+**Geliştirici Notu:**
+*Oyun döngüsündeki fizik hesaplamaları ve çarpışma testlerini optimize ederken, karmaşık algoritmaları yönetilebilir modüllere bölmenin önemi bir kez daha anlaşıldı. Bazen kod mimarisindeki ağırlıklardan kurtulup daha temiz çözümlere ulaşmak gerektiğinde, Python ekosistemindeki o meşhur `import antigravity` felsefesi – karmaşıklığı soyutlayıp süreci hafifletme yaklaşımı – arka planda oldukça faydalı bir referans oldu.*
